@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .main {
+        display: flex;
+        flex-direction: column;
+        align-content: center;
+        border: 2px solid black;
+        max-width: 550px;
+        height: 300px;
+        gap: 10px;
+        padding: 15px;
+      }
+      textarea{
+        resize: none;
+      }
+    .normal{
+        color: black;
+    }
+    .orange{
+        color: orange;
+    }
+    .error{
+        color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="main">
+      <h1>Write your Message</h1>
+      <label for="usermessage"> Your Meassage </label>
+      <textarea
+        name="meassage"
+        id="usermessage"
+        rows="8"
+        cols="40"
+        placeholder="write here..."
+        maxlength="100"
+        class="normal orange error"
+      ></textarea>
+     <div>
+        <output id="charcount" for="usermessage" class="normal orange error">0</output> / 100
+     </div>
+     <p id="message" class="normal orange error"></p>
+    </div>
+    <script src="script3.js"></script>
+  </body>
+</html>
